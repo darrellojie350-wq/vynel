@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>VYNÉL — A Taste for the Unexpected</title>
+  <meta name="description" content="VYNÉL — premium wigs and beauty. Intentional beauty. Expressive confidence." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Syne:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="terms-locked">
+  <div class="terms-gate" id="termsGate">
+    <div class="terms-gate-panel">
+      <p class="eyebrow">Before you continue</p>
+      <h2>Terms of use</h2>
+      <p class="terms-gate-lead">Please read and accept our Terms &amp; Conditions and Return Policy to enter the VYNÉL site.</p>
+      <div class="terms-gate-scroll">
+        <p>By using this website you agree to our rules on products, orders, payment, delivery, and returns. Hair and beauty items are personal-use products; returns are limited as set out in our Return Policy.</p>
+        <p>Full details are available in the documents below. You can review them anytime from the footer after you enter.</p>
+        <p class="terms-gate-links">
+          <a href="terms.html" target="_blank" rel="noopener">Terms &amp; Conditions</a>
+          <span>·</span>
+          <a href="returns.html" target="_blank" rel="noopener">Return Policy</a>
+        </p>
+      </div>
+      <label class="terms-gate-check">
+        <input type="checkbox" id="termsCheck" />
+        <span>I have read and agree to the Terms &amp; Conditions and Return Policy</span>
+      </label>
+      <button type="button" class="btn-solid" id="termsAccept" disabled>Enter VYNÉL</button>
+    </div>
+  </div>
+
+  <div class="loader" id="loader">
+    <div class="loader-logo">VYNÉL</div>
+    <div class="loader-line"><span></span></div>
+  </div>
+
+  <div class="cursor" id="cursor"><span></span></div>
+<nav class="nav" id="nav">
+    <a href="#home" class="logo"><img src="images/logo-mark.jpg" alt="VYNÉL" class="logo-img" /><span>VYNÉL</span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About</a>
+      <a href="#brand">Brand</a>
+      <a href="#community">Community</a>
+      <a href="#contact" class="nav-btn">Inquire</a>
+    </div>
+    <div class="nav-right">
+      <button class="cart-btn" id="cartBtn" aria-label="Bag">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6L5 3H2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg>
+        <span class="cart-badge" id="cartBadge" style="display:none">0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-media">
+        <img src="images/hero-portrait.jpg" alt="VYNÉL" class="hero-img hero-portrait" />
+        <div class="hero-shade"></div>
+      </div>
+      <div class="brand-stage" id="brandStage" aria-hidden="false">
+        <div class="stage-item si-vynel" id="stageVynel">VYNÉL</div>
+        <div class="stage-item si-elevate">ELEVATE</div>
+        <div class="stage-item si-embrace">EMBRACE</div>
+        <div class="stage-item si-become">BECOME</div>
+        <div class="stage-item si-crown">THE EDIT</div>
+      </div>
+      <div class="hero-content" id="heroContent">
+        <p class="eyebrow">A Taste for the Unexpected</p>
+        <h1 class="hero-title">
+          <span class="line"><span>Beauty,</span></span>
+          <span class="line"><span>considered.</span></span>
+        </h1>
+        <p class="hero-sub">Premium wigs &amp; beauty for presence that feels intentional.</p>
+        <a href="#gallery" class="btn-outline">Enter the Gallery</a>
+      </div>
+      <div class="scroll-hint">
+        <span></span>
+        <p>Scroll</p>
+      </div>
+    </section>
+
+    <section class="intro">
+      <div class="intro-track">
+        <span>Wigs</span><span>·</span>
+        <span>Units</span><span>·</span>
+        <span>Beauty</span><span>·</span>
+        <span>Confidence</span><span>·</span>
+        <span>Wigs</span><span>·</span>
+        <span>Units</span><span>·</span>
+        <span>Beauty</span><span>·</span>
+        <span>Confidence</span><span>·</span>
+      </div>
+    </section>
+
+    <section class="gallery-pin" id="gallery">
+      <div class="gallery-head">
+        <p class="eyebrow">01 — Gallery</p>
+        <h2>The Collection</h2>
+        <div class="cat-tabs" id="catTabs">
+          <button class="cat-tab active" data-cat="all">All</button>
+          <button class="cat-tab" data-cat="wigs">Wigs</button>
+          <button class="cat-tab" data-cat="bags">Bags</button>
+          <button class="cat-tab" data-cat="beauty">Beauty</button>
+          <button class="cat-tab" data-cat="perfume">Perfume</button>
+        </div>
+      </div>
+      <div class="gallery-viewport">
+        <div class="gallery-row" id="galleryRow"></div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-left">
+        <div class="about-img-wrap"><img src="images/about-edit.jpg" alt="VYNÉL — The Edit" /></div>
+      </div>
+      <div class="about-right">
+        <p class="eyebrow">02 — About</p>
+        <h2 class="about-title"><span class="line"><span>More than</span></span><span class="line"><span>beauty.</span></span></h2>
+        <p class="about-copy">VYNÉL is not simply a place to buy hair or beauty pieces. It is a world of considered beauty and crown-worthy confidence.</p>
+        <p class="about-copy">We curate premium units, textures and beauty essentials for presence that feels intentional.</p>
+      </div>
+    </section>
+
+    <section class="brand-board" id="brand">
+      <div class="brand-board-inner">
+        <img src="images/brand.jpg" alt="VYNÉL brand identity — A Taste for the Unexpected." class="brand-full" />
+        <div>
+          <p class="eyebrow">Brand</p>
+          <h2>A Taste for the Unexpected</h2>
+          <p>Identity expressed. Beauty, considered.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="community" id="community">
+      <p class="eyebrow">03 — Community</p>
+      <h2>You are VYNÉL.<br /><em>We are VYNÉL.</em></h2>
+      <p class="community-lead">Clients, creators and collaborators — join the circle.</p>
+      <form class="form" id="communityForm">
+        <div class="form-row">
+          <input type="text" name="name" placeholder="Your name" required />
+          <input type="email" name="email" placeholder="Email" required />
+        </div>
+        <select name="interest" required>
+          <option value="" disabled selected>I am interested in…</option>
+          <option value="client">Becoming a client</option>
+          <option value="team">Joining the team</option>
+          <option value="collab">Collaboration</option>
+          <option value="update">Updates only</option>
+        </select>
+        <button type="submit" class="btn-solid">Join the Community</button>
+      </form>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-grid">
+        <div>
+          <p class="eyebrow">04 — Inquire</p>
+          <h2>Begin a<br /><em>conversation.</em></h2>
+          <p class="contact-copy">Looking for a specific unit, texture or beauty product? Tell us — we respond personally.</p>
+        </div>
+        <form class="form" id="contactForm">
+          <input type="text" name="name" placeholder="Name" required />
+          <input type="email" name="email" placeholder="Email" required />
+          <textarea name="message" rows="4" placeholder="How can we help?" required></textarea>
+          <button type="submit" class="btn-solid">Send Inquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo-mark.jpg" alt="VYNÉL" class="footer-logo-img" />
+        <span class="footer-logo">VYNÉL</span>
+        <p class="footer-tag">A Taste for the Unexpected</p>
+      </div>
+      <div class="footer-links">
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="terms.html">Terms</a>
+        <a href="returns.html">Returns</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 VYNÉL · <a href="terms.html">Terms</a> · <a href="returns.html">Returns</a></p>
+    <p class="admin-link"><a href="admin.html">Owner access</a></p>
+  </footer>
+
+  <div class="modal" id="modal">
+    <div class="modal-bg"></div>
+    <div class="modal-panel">
+      <button class="modal-close" id="modalClose">×</button>
+      <div class="modal-media"><img id="mImg" src="" alt="" /></div>
+      <div class="modal-body">
+        <span id="mCat"></span>
+        <h3 id="mTitle"></h3>
+        <p id="mMeta"></p>
+        <p id="mDesc"></p>
+        <button type="button" class="btn-solid" id="mAddCart">Add to bag</button>
+        <a href="#contact" class="btn-outline" id="mCta">Inquire about this piece</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag">
+    <div class="cart-head">
+      <h3>Your bag</h3>
+      <button type="button" class="cart-close" id="cartClose" aria-label="Close">×</button>
+    </div>
+    <div class="cart-list" id="cartList"></div>
+    <div class="cart-foot">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong id="cartTotal">₦0</strong>
+      </div>
+      <div class="checkout-fields">
+        <input type="text" id="checkoutName" placeholder="Full name" />
+        <input type="email" id="checkoutEmail" placeholder="Email for receipt" required />
+      </div>
+      <button type="button" class="btn-solid" id="checkoutBtn">Pay with Paystack</button>
+      <p class="cart-terms">By paying you agree to our <a href="terms.html">Terms</a> and <a href="returns.html">Return Policy</a>.</p>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
